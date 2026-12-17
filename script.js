@@ -2,11 +2,11 @@ const WA="212775697506"; // numéro WhatsApp des commandes
 const C={variateurs:["Variateurs de vitesse","Pilotez vos moteurs"],mesure:["Centrales de mesure","Suivez votre énergie"],disjoncteurs:["Disjoncteurs","Protégez vos installations"],automates:["Automates","Automatisez simplement"]};
 // id, catégorie, nom, image, description, caractéristiques, prix (0 = sur demande), meilleure vente
 const P=[
-["atv312","variateurs","Schneider Altivar ATV312H037N4","images/variateur-atv312.jpg","Variateur de vitesse pour moteur asynchrone triphasé.",{Référence:"ATV312H037N4",Puissance:"0,37 kW (0,5 HP)",Alimentation:"380 à 500 V triphasé"},0,1],
-["pm5331","mesure","PowerLogic PM5331","images/centrale-pm5331.jpg","Centrale de mesure pour le suivi détaillé d’une installation électrique.",{Référence:"METSEPM5331","Alimentation CA":"100 à 415 V, 50/60 Hz","Alimentation CC":"125 à 250 V"},0,1],
-["pm2220","mesure","EasyLogic PM2220","images/centrale-pm2220.jpg","Centrale de mesure compacte pour tableau électrique.",{Référence:"METSEPM2220","Alimentation CA":"44 à 277 V, 50/60 Hz","Alimentation CC":"44 à 277 V"},0,1],
-["nsx100","disjoncteurs","ComPacT NSX100H","images/disjoncteur-nsx100h.jpg","Bloc de coupure pour disjoncteur boîtier moulé. Déclencheur à préciser à la commande.",{Référence:"C10H3",Calibre:"100 A",Pôles:"3P","Pouvoir de coupure":"70 kA"},0,1],
-["logo","automates","Module logique Siemens LOGO!","images/siemens-logo.jpg","Petit automate avec écran pour l’éclairage, le pompage et les machines simples.",{Marque:"Siemens",Gamme:"LOGO!",Version:"À confirmer à la commande"},0,1]];
+["atv312","variateurs","Schneider Altivar ATV312H037N4","variateur-atv312.jpg","Variateur de vitesse pour moteur asynchrone triphasé.",{Référence:"ATV312H037N4",Puissance:"0,37 kW (0,5 HP)",Alimentation:"380 à 500 V triphasé"},0,1],
+["pm5331","mesure","PowerLogic PM5331","centrale-pm5331.jpg","Centrale de mesure pour le suivi détaillé d’une installation électrique.",{Référence:"METSEPM5331","Alimentation CA":"100 à 415 V, 50/60 Hz","Alimentation CC":"125 à 250 V"},0,1],
+["pm2220","mesure","EasyLogic PM2220","centrale-pm2220.jpg","Centrale de mesure compacte pour tableau électrique.",{Référence:"METSEPM2220","Alimentation CA":"44 à 277 V, 50/60 Hz","Alimentation CC":"44 à 277 V"},0,1],
+["nsx100","disjoncteurs","ComPacT NSX100H","disjoncteur-nsx100h.jpg","Bloc de coupure pour disjoncteur boîtier moulé. Déclencheur à préciser à la commande.",{Référence:"C10H3",Calibre:"100 A",Pôles:"3P","Pouvoir de coupure":"70 kA"},0,1],
+["logo","automates","Module logique Siemens LOGO!","siemens-logo.jpg","Petit automate avec écran pour l’éclairage, le pompage et les machines simples.",{Marque:"Siemens",Gamme:"LOGO!",Version:"À confirmer à la commande"},0,1]];
 Object.assign(C,{contacteurs:["Contacteurs et relais","Commandez vos moteurs"],boutons:["Boutons et signalisation","Équipez vos armoires"]});
 const NP="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><path d="M215 60l-70 100h48l-10 80 72-105h-50z" fill="#0a1f44"/><text x="200" y="280" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#0a1f44">Photo à venir</text></svg>');
 P.push(
