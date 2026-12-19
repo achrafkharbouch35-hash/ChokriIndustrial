@@ -86,7 +86,7 @@ const R=[
 ["chemin","cablage","Chemin de câbles","Dimensions:Toutes dimensions"],
 ["accessoire","cablage","Accessoire rouge avec câble","Désignation:À confirmer"]];
 // [id, catégorie, nom, image, description, caractéristiques, prix, meilleure vente]
-const P=R.map(r=>[r[0],r[1],r[2],"images/"+r[0]+".jpg",r[5]||D[r[1]],Object.fromEntries(r[3].split("|").map(x=>x.split(":"))),0,r[4]||0]);
+const P=R.map(r=>[r[0],r[1],r[2],""+r[0]+".jpg",r[5]||D[r[1]],Object.fromEntries(r[3].split("|").map(x=>x.split(":"))),0,r[4]||0]);
 const NP="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300"><rect width="400" height="300" fill="#fff"/><path d="M215 60l-70 100h48l-10 80 72-105h-50z" fill="#0a1f44"/><text x="200" y="280" text-anchor="middle" font-family="sans-serif" font-size="22" fill="#0a1f44">Photo à venir</text></svg>');
 const img=(p,a)=>`<img src="${window.IMG&&IMG[p[0]]||p[3]}" alt="${a??p[2]}" loading="lazy" onerror="this.onerror=null;this.src=NP">`;
 const $=s=>document.querySelector(s),price=p=>p[6]?p[6]+" DH":"Prix sur demande",find=i=>P.find(p=>p[0]==i);
